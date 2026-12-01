@@ -27,6 +27,8 @@ Updated 24 November 2026
 
 In southern England, October, November and December are both the wettest months and the months the leaves come down, averaging about 86 to 87 mm of rain each ([Met Office](https://www.metoffice.gov.uk/research/climate/maps-and-data/location-specific-long-term-averages/u10hb5)). A clean in September leaves the gutters exposed to the whole leaf drop. A clean once the trees are bare clears the lot before the rest of winter.
 
+On a terrace or semi with a shared run, timing the clean with your neighbours saves a second visit. See [shared gutters](https://www.gutterteam.co.uk/advice/shared-gutters-neighbours/).
+
 ## Local tree patterns
 
 - **Oak** (Hartley Wintney Common, Zebon Copse, Fleet streets): one heavy drop from October to early December, plus acorns. Clean after it finishes.

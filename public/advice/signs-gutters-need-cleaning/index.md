@@ -27,6 +27,8 @@ Updated 24 November 2026
 3. **Staining on brickwork or fascias** below the gutter line.
 4. **Damp patches inside** on upper walls or ceilings near the eaves.
 
+On terraces and semis, the overflow you can see may come from a blockage further along a shared run. See [shared gutters: who is responsible?](https://www.gutterteam.co.uk/advice/shared-gutters-neighbours/)
+
 On rendered houses, overflow tends to leave dark streaks down the same patch of wall and can get into cracks behind the render. [Guildford Render explains how render and damp interact](https://www.guildfordrender.co.uk/render-and-damp).
 
 ## Don't climb

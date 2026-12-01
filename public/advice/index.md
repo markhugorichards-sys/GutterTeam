@@ -36,7 +36,11 @@ Read the guide](https://www.gutterteam.co.uk/advice/pine-needles-in-gutters/)[##
 
 Care, repair and consent for older properties.
 
-Read the guide](https://www.gutterteam.co.uk/advice/cast-iron-gutters/)[### Gutter vacuums explained
+Read the guide](https://www.gutterteam.co.uk/advice/cast-iron-gutters/)[### Shared gutters: who is responsible?
+
+Terraces, semis and shared downpipes: who pays, and how to agree the work.
+
+Read the guide](https://www.gutterteam.co.uk/advice/shared-gutters-neighbours/)[### Gutter vacuums explained
 
 How ground-level vacuum cleaning works and when ladders are still needed.
 

@@ -260,6 +260,7 @@ GUIDES = [
  {"slug": "gutter-guards-do-they-work", "name": "Do gutter guards work?", "short": "Micro-mesh, brush, foam and covers compared for local trees."},
  {"slug": "pine-needles-in-gutters", "name": "Pine needles in gutters", "short": "Why needles are the hardest local debris and what to do about them."},
  {"slug": "cast-iron-gutters", "name": "Cast iron gutters on period homes", "short": "Care, repair and consent for older properties."},
+ {"slug": "shared-gutters-neighbours", "name": "Shared gutters: who is responsible?", "short": "Terraces, semis and shared downpipes: who pays, and how to agree the work."},
  {"slug": "skyvac-gutter-cleaning", "name": "Gutter vacuums explained", "short": "How ground-level vacuum cleaning works and when ladders are still needed."},
  {"slug": "gutter-cleaning-statistics-uk", "name": "Gutter cleaning data and local housing facts", "short": "Sourced figures on costs, rainfall, damage and local housing stock."},
 ]

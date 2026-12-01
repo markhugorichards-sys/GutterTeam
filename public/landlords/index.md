@@ -24,6 +24,8 @@ Scheduled cleans, dated photo records and repairs approved by you, across one pr
 
 Overflowing gutters are a common cause of damp complaints. Repairs to the structure and exterior of a let home, including drains and gutters, are usually the landlord's responsibility under section 11 of the Landlord and Tenant Act 1985. A dated photo record shows the gutters were maintained.
 
+On terraced and semi-detached lets, a blocked shared gutter can cause damp next door as well as in your property. See [shared gutters: who is responsible?](https://www.gutterteam.co.uk/advice/shared-gutters-neighbours/)
+
 ## Getting a portfolio price
 
 Send the postcodes and property types in the enquiry form, or email a list. You'll get a price for each property and a suggested visit schedule.
